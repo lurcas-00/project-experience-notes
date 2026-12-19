@@ -8,6 +8,12 @@
 
 点木头劈柴，免费体验。
 
+## 实用工具
+
+[额度雷达：Codex Reset 预测](https://codex-reset-prediction.xiaodoula.com/)
+
+第三方实验性预测，仅供参考，不代表个人账户的刷新时间。
+
 ## 01 先认识我：为什么开始，用 AI 做了什么
 
 [AI 大爆发的时代，我用 AI 做了些什么？](./README.md)
